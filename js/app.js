@@ -180,7 +180,7 @@
     $("#spk-cats").innerHTML = groups.map((g) => {
       const p = ui.dateParts(g.date);
       // "Wed Session 2", or the start time when titles repeat ("Fri 3:45 PM")
-      const label = /^Session \d/.test(g.item.title) ? g.item.title : ui.fmtTime(g.item.start);
+      const label = /^(LOVB )?(Session \d|Panel)/.test(g.item.title) ? g.item.title : ui.fmtTime(g.item.start);
       return `<a class="chip" href="#${ui.esc(g.item.id)}">${ui.esc(p.weekdayShort)} ${ui.esc(label)}</a>`;
     }).join("");
     $("#spk-list").innerHTML = groups.length
