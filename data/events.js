@@ -21,7 +21,13 @@
      tbc: true                    // true = NOT CONFIRMED YET (shows a small "TBC" tag)
    }
 
-   SIMULTANEOUS SESSIONS (breakouts in different rooms/courts)
+   SPEAKER SESSIONS
+   Give the item an `id` and `speakers: true`. Speakers and rooms come from
+   data/speakers.js (match each speaker's `session` to this id):
+   { start: "10:00", end: "10:50", type: "education", title: "Session 2",
+     id: "wed-s2", speakers: true }
+
+   SIMULTANEOUS SESSIONS without speaker data (breakouts in different rooms/courts)
    Use `tracks` instead of speaker/location. `title` on a track is optional:
    {
      start: "10:00", end: "10:50", type: "education", title: "Session 2",
@@ -96,10 +102,7 @@ window.SUMMIT.EVENTS = [
             location: "Hemisfair Ballroom C1",
             description: "Welcome. All attendees." },
           { start: "10:00", end: "10:50", type: "education", title: "Session 2",
-            tracks: [
-              { location: "Room 212A" },
-              { location: "Room 212B" }
-            ] },
+            id: "wed-s2", speakers: true },
           { start: "11:00", end: "11:50", type: "meal",
             title: "Chase Lunch & Learn",
             location: "Hemisfair Ballroom C1",
@@ -109,30 +112,13 @@ window.SUMMIT.EVENTS = [
             location: "Alamodome",
             description: "Walk over from the convention center." },
           { start: "14:00", end: "14:50", type: "education", title: "Session 3",
-            tracks: [
-              { location: "Room 212A" },
-              { location: "Room 212B" }
-            ] },
+            id: "wed-s3", speakers: true },
           { start: "15:00", end: "15:50", type: "court", title: "Session 4",
-            tracks: [
-              { location: "Hemisfair Ballroom C1" },
-              { location: "Room 212A" },
-              { location: "Hall 3 · Court 1" },
-              { location: "Hall 3 · Court 2" },
-              { location: "Hall 3 · Court 3" }
-            ] },
+            id: "wed-s4", speakers: true },
           { start: "16:00", end: "16:50", type: "court", title: "Session 5",
-            tracks: [
-              { location: "Hemisfair Ballroom C1" },
-              { location: "Room 212A" },
-              { location: "Hall 3 · Court 1" }
-            ] },
+            id: "wed-s5", speakers: true },
           { start: "17:00", end: "17:50", type: "court", title: "Session 6",
-            tracks: [
-              { location: "Room 212A" },
-              { location: "Room 212B" },
-              { location: "Hall 3 · Court 1" }
-            ] },
+            id: "wed-s6", speakers: true },
           { start: "19:00", end: "21:00", type: "match",
             title: "Pro Match: LOVB Austin vs. LOVB Nebraska",
             location: "Frost Bank Arena",
@@ -153,22 +139,14 @@ window.SUMMIT.EVENTS = [
             location: "Hemisfair Ballroom C1",
             description: "All attendees." },
           { start: "10:00", end: "10:50", type: "court", title: "Session 7",
-            tracks: [
-              { location: "Room 212A" },
-              { location: "AVCA Hall 4 Court" },
-              { location: "AVCA Beach Court" }
-            ] },
-          { start: "11:00", end: "11:50", type: "education", title: "Session 8",
-            location: "Hemisfair Ballroom C1" },
+            id: "thu-s7", speakers: true },
+          { start: "11:00", end: "11:50", type: "court", title: "Session 8",
+            id: "thu-s8", speakers: true },
           { start: "12:00", end: "12:50", type: "meal",
             title: "Lunch",
             location: "Hemisfair Ballroom C1" },
           { start: "13:00", end: "13:50", type: "court", title: "Session 9",
-            tracks: [
-              { location: "Hemisfair Ballroom C1", title: "Moms in Coaching Panel" },
-              { location: "Room 212A" },
-              { location: "AVCA Hall 4 Court" }
-            ] },
+            id: "thu-s9", speakers: true },
           { start: "14:00", end: "15:00", type: "special",
             title: "Closing Session",
             location: "Hemisfair Ballroom C1" },
@@ -214,18 +192,19 @@ window.SUMMIT.EVENTS = [
             description: "What every first-time attendee needs to know." },
           { start: "10:45", end: "11:45", type: "education", title: "AVCA Education Sessions",
             description: "Your LOVB host picks the sessions and takes your group." },
-          { start: "12:00", end: "13:00", type: "meal", title: "Lunch",
+          { start: "12:00", end: "13:00", type: "meal", title: "Chase Lunch & Learn",
+            location: "Room 212A",
             description: "With your host group." },
           { start: "13:15", end: "14:15", type: "education", title: "AVCA Education Sessions",
             description: "Stick with your host group." },
           { start: "14:30", end: "15:30", type: "education", title: "AVCA Education Sessions",
             description: "Stick with your host group." },
           { start: "15:45", end: "16:45", type: "education", title: "LOVB Classroom Session",
-            location: "Room 212A" },
+            id: "fri-c1", speakers: true },
           { start: "17:00", end: "17:50", type: "education", title: "LOVB Classroom Session",
-            location: "Room 212A" },
+            id: "fri-c2", speakers: true },
           { start: "18:00", end: "18:50", type: "education", title: "LOVB Classroom Session",
-            location: "Room 212A / 212B", tbc: true },
+            id: "fri-c3", speakers: true },
           { start: "19:15", end: "21:15", type: "meal",
             title: "Small Group Dinner",
             description: "Get-to-know-you dinner with your small group. Just you and the other coaches!" },
@@ -253,7 +232,7 @@ window.SUMMIT.EVENTS = [
           { start: "15:30", end: "16:30", type: "education", title: "AVCA Education Sessions",
             description: "Stick with your host group." },
           { start: "16:45", end: "18:00", type: "education", title: "LOVB Classroom Panel",
-            location: "Room 212A" },
+            id: "sat-panel", speakers: true },
           { start: "18:15", end: "20:30", type: "meal",
             title: "Small Group Dinner with Your LOVB Host",
             description: "Dine-around dinner with your small group and host." }

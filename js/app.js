@@ -110,7 +110,7 @@
       if (next > -1) statuses[next] = "next";
     }
     $("#schedule").innerHTML = items.length
-      ? `${ui.DayHeading(day.date)}<ol class="slots">${items.map((it, i) => ui.ScheduleCard(it, statuses[i])).join("")}</ol>`
+      ? `${ui.DayHeading(day.date)}<ol class="slots">${items.map((it, i) => ui.ScheduleCard(it, statuses[i], state.eventId)).join("")}</ol>`
       : `<p class="empty">Schedule coming soon.</p>`;
 
     // On a busy day, offer a shortcut past finished sessions.
@@ -169,14 +169,52 @@
     });
   }
 
+  /* ======================= SPEAKERS PAGE ======================= */
+  function renderSpeakers() {
+    const event = findEvent(state.eventId);
+    const now = centralNow();
+    const groups = [];
+    event.days.forEach((d) => d.items.forEach((it) => {
+      if (it.speakers) groups.push({ item: it, date: d.date, status: itemStatus(it, d.date, now) });
+    }));
+    $("#spk-cats").innerHTML = groups.map((g) => {
+      const p = ui.dateParts(g.date);
+      return `<a class="chip" href="#${ui.esc(g.item.id)}">${ui.esc(p.weekdayShort)} ${ui.esc(g.item.title.replace(/^LOVB /, ""))}</a>`;
+    }).join("");
+    $("#spk-list").innerHTML = groups.length
+      ? groups.map((g) => ui.SpeakerGroup(g.item, g.date, g.status)).join("")
+      : '<p class="empty">Speakers coming soon.</p>';
+    applySearch();
+    // Arriving from a schedule card (#session-id): jump to that session once.
+    if (location.hash && !renderSpeakers.jumped) {
+      renderSpeakers.jumped = true;
+      const el = document.getElementById(location.hash.slice(1));
+      if (el) setTimeout(() => el.scrollIntoView(), 0);
+    }
+  }
+
+  function applySearch() {
+    const q = ($("#spk-search")?.value || "").trim().toLowerCase();
+    document.querySelectorAll(".spk").forEach((li) => {
+      li.hidden = !!q && !li.textContent.toLowerCase().includes(q);
+    });
+    document.querySelectorAll(".spk-group").forEach((g) => {
+      g.hidden = !g.querySelector(".spk:not([hidden])");
+    });
+    const empty = $("#spk-empty");
+    if (empty) empty.hidden = !q || !!document.querySelector(".spk-group:not([hidden])");
+  }
+
   function render() {
     renderEventSwitch();
     if (page === "schedule") renderSchedule();
     if (page === "faq") renderFaq();
+    if (page === "speakers") renderSpeakers();
   }
 
   applyEvent(state.eventId);
   render();
+  if (page === "speakers") $("#spk-search").addEventListener("input", applySearch);
 
   // Keep "Happening now" fresh while the page stays open.
   if (page === "schedule") setInterval(renderSchedule, 60 * 1000);

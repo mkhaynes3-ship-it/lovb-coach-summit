@@ -144,12 +144,43 @@
 
   /* ---------- ScheduleCard ---------- */
   // status: "now" | "next" | "past" | ""
-  function ScheduleCard(item, status) {
+  // Speaker entries for one session id, in the order listed in data/speakers.js
+  // Rooms always listed in this order (others go last, in the order given)
+  const ROOM_ORDER = ["Hemisfair Ballroom C1", "Room 212A", "Room 212B", "Room 214AB",
+    "Hall 3 · Court 1", "Hall 3 · Court 3", "Hall 3 · Court 8", "AVCA Hall 4 Court", "AVCA Beach Court"];
+  const roomRank = (r) => { const i = ROOM_ORDER.indexOf(r); return i < 0 ? 99 : i; };
+
+  function sessionSpeakers(id) {
+    const out = [];
+    (S.SPEAKERS || []).forEach((p) => p.sessions.forEach((x) => {
+      if (x.session === id) out.push({ person: p, entry: x });
+    }));
+    return out.map((x, i) => ({ ...x, i }))
+      .sort((a, b) => roomRank(a.entry.room) - roomRank(b.entry.room) || a.i - b.i);
+  }
+  const uniq = (arr) => arr.filter((v, i) => arr.indexOf(v) === i);
+
+  // High-level summary for a speaker session: rooms + one link (no names)
+  function SessionSummary(item, eventId) {
+    const list = sessionSpeakers(item.id);
+    const rooms = uniq(list.map((x) => x.entry.room));
+    const lead = rooms.length > 1
+      ? `${rooms.length} breakouts. Pick one.`
+      : `${list.length} ${list.length === 1 ? "speaker" : "speakers"}`;
+    return `
+      <p class="card__desc">${esc(lead)}</p>
+      ${rooms.length > 1
+        ? `<ul class="rooms">${rooms.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>`
+        : LocationLabel(rooms[0])}
+      <a class="see-speakers" href="speakers.html?event=${esc(eventId)}#${esc(item.id)}">See speakers ${ICONS.arrow}</a>`;
+  }
+
+  function ScheduleCard(item, status, eventId) {
     const iconName = item.icon || TYPE_ICON[item.type] || "clock";
     const nowBadge = status === "now" ? '<span class="now-badge"><i></i>Now</span>'
       : status === "next" ? '<span class="next-badge">Up next</span>' : "";
 
-    const detail = item.tracks
+    const detail = item.speakers ? SessionSummary(item, eventId) : item.tracks
       ? `<ul class="tracks">
           ${item.tracks.map((t) => `
             <li class="track">
@@ -174,6 +205,46 @@
       </li>`;
   }
 
+  /* ---------- SpeakerCard ---------- */
+  const initials = (name) => name.replace(/"[^"]*"/g, "").replace(/^Dr\.\s*/, "")
+    .split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
+
+  function SpeakerCard(person, entry) {
+    const head = `
+        <span class="spk__avatar" aria-hidden="true">${esc(initials(person.name))}</span>
+        <span class="spk__main">
+          <span class="spk__name">${esc(person.name)}</span>
+          ${person.title ? `<span class="spk__title">${esc(person.title)}</span>` : ""}
+          <span class="spk__where">${LocationLabel(entry.room)}${entry.talk ? `<span class="spk__talk">${esc(entry.talk)}</span>` : ""}</span>
+        </span>`;
+    if (!person.bio || !person.bio.length) {
+      return `<li class="spk"><div class="spk__head">${head}<span class="spk__soon">Bio coming soon</span></div></li>`;
+    }
+    return `
+      <li class="spk" data-name="${esc(person.name.toLowerCase())}">
+        <details>
+          <summary class="spk__head">${head}<span class="spk__more">Bio<i class="faq__icon" aria-hidden="true"></i></span></summary>
+          <div class="spk__bio">${person.bio.map((b) => `<p>${esc(b)}</p>`).join("")}</div>
+        </details>
+      </li>`;
+  }
+
+  /* ---------- SpeakerGroup (one session) ---------- */
+  function SpeakerGroup(item, date, status) {
+    const p = dateParts(date);
+    const list = sessionSpeakers(item.id);
+    const badge = status === "now" ? '<span class="now-badge"><i></i>Now</span>'
+      : status === "next" ? '<span class="next-badge">Up next</span>' : "";
+    return `
+      <section class="spk-group" id="${esc(item.id)}">
+        <h2 class="spk-group__head">
+          <span class="spk-group__when">${esc(p.weekdayShort)} · ${fmtRange(item.start, item.end)}</span>
+          <span class="spk-group__title">${esc(item.title)}${badge}</span>
+        </h2>
+        <ul class="spk-list">${list.map((x) => SpeakerCard(x.person, x.entry)).join("")}</ul>
+      </section>`;
+  }
+
   /* ---------- FaqAccordion ---------- */
   function FaqAccordion(question, eventId) {
     const a = question.answer;
@@ -192,5 +263,6 @@
       </details>`;
   }
 
-  S.ui = { EventSelector, EventHero, DateSelector, DayHeading, ScheduleCard, LocationLabel, SpeakerInfo, FaqAccordion, esc };
+  S.ui = { EventSelector, EventHero, DateSelector, DayHeading, ScheduleCard, LocationLabel, SpeakerInfo, FaqAccordion,
+    SpeakerCard, SpeakerGroup, dateParts, esc };
 })();
