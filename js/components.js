@@ -264,5 +264,6 @@
   }
 
   S.ui = { EventSelector, EventHero, DateSelector, DayHeading, ScheduleCard, LocationLabel, SpeakerInfo, FaqAccordion,
-    SpeakerCard, SpeakerGroup, dateParts, esc };
+    SpeakerCard, SpeakerGroup, dateParts, esc,
+    fmtTime: (t) => { const f = fmtTime(t); return `${f.time} ${f.period}`; } };
 })();
