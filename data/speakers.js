@@ -158,12 +158,6 @@ window.SUMMIT.SPEAKERS = [
     sessions: [{ session: "wed-s4", room: "Room 214AB", talk: "Recruiting Seminar" }]
   },
   {
-    name: "Joy Fuerbringer",
-    title: "",
-    bio: [],
-    sessions: [{ session: "wed-s4", room: "Room 214AB", talk: "Recruiting Seminar" }]
-  },
-  {
     name: "Carol Price-Torok",
     title: "Head Coach, UTSA Volleyball",
     bio: [
