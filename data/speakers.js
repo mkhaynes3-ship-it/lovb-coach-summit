@@ -31,7 +31,7 @@ window.SUMMIT.SPEAKERS = [
     ],
     sessions: [
       { session: "wed-s2", room: "Hemisfair Ballroom C1", talk: "The Root of Float Serve Anxiety: Building More Self-Efficient and Confident Passers (Part 1)" },
-      { session: "wed-s5", room: "Hall 3 · Court 8", talk: "The Root of Float Serve Anxiety, Part 2: On-Court Q&A + Technical Breakdown" }
+      { session: "wed-s5", room: "Hall 3 · Court 1", talk: "The Root of Float Serve Anxiety, Part 2: On-Court Q&A + Technical Breakdown" }
     ]
   },
   {
@@ -184,7 +184,7 @@ window.SUMMIT.SPEAKERS = [
       "Dr. Brooke Rundle is a Certified Mental Performance Consultant® and Licensed Professional Counselor who works with club, collegiate and professional volleyball programs on mental resilience, focus, performance anxiety and team cohesion.",
       "A former All-American setter at UC Santa Barbara, she led the Gauchos to back-to-back Elite Eights and played professionally in Slovenia and the Netherlands."
     ],
-    sessions: [{ session: "wed-s5", room: "Hemisfair Ballroom C1", talk: "Using Improv to Improve Athlete Communication and Build Team Cohesion" }]
+    sessions: [{ session: "wed-s5", room: "Room 212B", talk: "Using Improv to Improve Athlete Communication and Build Team Cohesion" }]
   },
   {
     name: "Kaiao Nahale-a",
@@ -202,7 +202,7 @@ window.SUMMIT.SPEAKERS = [
       "Ella Dooley is a volleyball, cross-country and track athlete from the Austin area who founded S.A.F.E. (Sports Are For Everyone), an initiative to make youth sports more inclusive for neurodivergent athletes.",
       "She serves on the LOVB Club Athlete Council, and her goal is to help coaches look beyond behavior so every athlete is coached, challenged and valued for exactly who they are."
     ],
-    sessions: [{ session: "wed-s5", room: "Room 212B", talk: "What Are We Missing? Coaching Neurodivergent Athletes" }]
+    sessions: [{ session: "wed-s6", room: "Room 212B", talk: "What Are We Missing? Coaching Neurodivergent Athletes" }]
   },
   {
     name: "Helen Lin Walker",
@@ -222,7 +222,7 @@ window.SUMMIT.SPEAKERS = [
       "David Gil leads the sports science work at VERT, the wearable platform that measures jump height and landing impact in real time for volleyball programs around the world.",
       "With a background in exercise science, physiology and biomechanics, he runs VERT's movement clinics teaching athletes to \"land how you load.\""
     ],
-    sessions: [{ session: "wed-s5", room: "Hall 3 · Court 1", talk: "What Goes Up… How to Teach and Improve Athlete Landings for All Jumps at Every Level" }]
+    sessions: [{ session: "wed-s6", room: "Hall 3 · Court 1", talk: "What Goes Up… How to Teach and Improve Athlete Landings for All Jumps at Every Level" }]
   },
 
   /* ---------------- Wednesday · Session 6 ---------------- */
@@ -233,7 +233,19 @@ window.SUMMIT.SPEAKERS = [
       "In more than two decades at West Florida, Melissa Wolter has become the winningest coach in Gulf South Conference history, with 14 conference tournament titles, 17 regular-season titles and 19 straight NCAA Tournament appearances.",
       "She has coached 32 AVCA All-Americans, been named GSC Coach of the Year ten times and spent 17 years in the USA Volleyball High Performance pipeline."
     ],
-    sessions: [{ session: "wed-s6", room: "Room 212A" }]
+    sessions: [{ session: "wed-s6", room: "Room 212A", talk: "Presenting with Haley Case" }]
+  },
+  {
+    name: "Haley Case",
+    title: "Head Coach, University of Indianapolis Volleyball",
+    bio: [
+      "Haley Case is the head coach at the University of Indianapolis. In two seasons, she has led the Greyhounds to back-to-back NCAA regional appearances. Her 2026 team went 26-6, the program's most wins since its 2012 regional title, and produced two AVCA All-Americans.",
+      "Before UIndy, she was the 2021 AVCA Assistant Coach of the Year at West Florida. A three-time All-American middle blocker at Wheeling, she won the 2015 NCAA Division II national championship, was named 2016 Atlantic Region Player of the Year and later played professionally in Germany."
+    ],
+    sessions: [
+      { session: "wed-s6", room: "Room 212A", talk: "Presenting with Melissa Wolter" },
+      { session: "thu-s9", room: "Hemisfair Ballroom C1", talk: "Both Sides of the Net: Moms on Leading Teams and Raising Families" }
+    ]
   },
   {
     name: "Jordan Watson",
@@ -242,7 +254,7 @@ window.SUMMIT.SPEAKERS = [
       "Jordan Watson, RDN, CDCES, is a Registered Dietitian with BayCare and the Performance Dietitian and Coach for Tampa United Volleyball Academy, where she has provided nutrition education to club athletes for five years.",
       "A former NCAA Division II player at Alaska Anchorage, she regularly speaks on sports nutrition for youth athletes and mindful eating."
     ],
-    sessions: [{ session: "wed-s6", room: "Room 212B", talk: "The Language of Fuel: Understanding RED-S and Building Positive Nutrition Conversations" }]
+    sessions: [{ session: "wed-s6", room: "Room 214AB", talk: "The Language of Fuel: Understanding RED-S and Building Positive Nutrition Conversations" }]
   },
   {
     name: "Sean Huiet",
@@ -251,7 +263,7 @@ window.SUMMIT.SPEAKERS = [
       "Now in his seventh season leading Texas State, Sean Huiet is 134-59 overall and became the fastest head coach in program history to reach 100 wins.",
       "He has taken the Bobcats to back-to-back NCAA Tournaments and, counting 14 seasons on staff in San Marcos, has been part of 12 conference championships."
     ],
-    sessions: [{ session: "wed-s6", room: "Room 214AB" }]
+    sessions: [{ session: "wed-s5", room: "Room 214AB" }]
   },
   {
     name: "Rachel Ferguson",
@@ -269,7 +281,7 @@ window.SUMMIT.SPEAKERS = [
       "Amir Lugo-Rodriguez helped Team USA win gold at the 2026 FIVB Girls U17 World Championship without dropping a set.",
       "A 2017 AVCA First Team All-American middle blocker at Long Beach State, he has coached at Cal, Northwestern, USC and UCLA, and has coached club at SC Rockstar since 2013."
     ],
-    sessions: [{ session: "wed-s6", room: "Hall 3 · Court 8", talk: "Culture by Design: How to Build It, Keep It, and Plan Your Season Around It" }]
+    sessions: [{ session: "wed-s6", room: "Hemisfair Ballroom C1", talk: "Culture by Design: How to Build It, Keep It, and Plan Your Season Around It" }]
   },
 
   /* ---------------- Thursday · Session 7 ---------------- */
