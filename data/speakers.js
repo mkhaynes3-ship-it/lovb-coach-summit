@@ -59,7 +59,7 @@ window.SUMMIT.SPEAKERS = [
       "Eduardo Fiallos develops learning curriculum and onboarding materials for VolleyStation users and provides statistical and technical insights to volleyball coaches, analysts and fans.",
       "He is also a writer, presenter, coach developer and mentor who writes on Substack at inspiringcoaches.us. He holds an M.A. in learning sciences and human development and has more than three decades of coaching experience."
     ],
-    sessions: [{ session: "wed-s2", room: "Room 214AB", talk: "Seek, Steal, Start Small: A Framework for Growing as a Coach" }]
+    sessions: [{ session: "wed-s2", room: "Room 214AB", talk: "Steal, Seek, Start Small: A Framework for Growing as a Coach" }]
   },
 
   /* ---------------- Wednesday · Session 3 ---------------- */
