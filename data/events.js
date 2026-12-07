@@ -185,30 +185,49 @@ window.SUMMIT.EVENTS = [
       {
         date: "2026-12-18", // Friday — Junior Summit programming starts
         items: [
+          { start: "07:30", end: "08:30", type: "social",
+            title: "Fellowship of Christian Athletes Coaches Breakfast",
+            description: "Optional." },
           { start: "09:00", end: "09:15", type: "meal", title: "Breakfast" },
-          { start: "09:30", end: "10:30", type: "education",
-            title: "AVCA Convention 101",
-            location: "Room 214CD",
-            description: "What every first-time attendee needs to know." },
-          { start: "10:45", end: "11:45", type: "education", title: "AVCA Education Sessions",
-            description: "Your LOVB host picks the sessions and takes your group." },
+          { start: "09:30", end: "10:30", type: "education", title: "AVCA Education Sessions",
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "AVCA Convention 101: What Every First-Time Attendee Needs to Know", location: "Room 214CD" },
+              { title: "The Standard of Excellence: Championship Perspective and the Future of Coaching (AVCA Signature Conversation)", location: "Hemisfair Ballroom C1" }
+            ] },
+          { start: "10:45", end: "11:45", type: "education", title: "AVCA Education Session",
+            tracks: [
+              { title: "Vision Training for Volleyball", location: "Room 217AB" }
+            ] },
           { start: "12:00", end: "13:00", type: "meal", title: "Chase Lunch & Learn",
             location: "Room 212A",
             description: "With your host group." },
           { start: "13:15", end: "14:15", type: "education", title: "AVCA Education Sessions",
-            description: "Stick with your host group." },
-          { start: "14:30", end: "15:30", type: "education", title: "AVCA Education Sessions",
-            description: "Stick with your host group." },
-          { start: "15:45", end: "16:45", type: "education", title: "LOVB Session 1",
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "Semifinal Match Analysis", location: "Hemisfair Ballroom C1" },
+              { title: "A Lifetime in Volleyball: Lessons, Leadership and Legacy", location: "Room 217AB" }
+            ] },
+          { start: "14:30", end: "15:30", type: "court", title: "AVCA On-Court Sessions",
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "On-Court Session presented by USA Volleyball", location: "Hall 4 · Court 1" },
+              { title: "Creating Chaos: Maximizing Court Time and Helping Athletes Work Through Pressure", location: "Hall 4 · Court 2" }
+            ] },
+          { start: "15:45", end: "16:45", type: "education", title: "AVCA Education Sessions",
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "Defend the Court: Building a Better Defensive Team", location: "Hall 4 · Court 1" },
+              { title: "Keynote: Legends and Leaders: Conversations with Volleyball's Greatest Minds", location: "Hemisfair Ballroom C1" }
+            ] },
+          { start: "17:00", end: "17:50", type: "education", title: "LOVB Session 1",
             id: "fri-c1", speakers: true },
-          { start: "17:00", end: "17:50", type: "education", title: "LOVB Session 2",
+          { start: "18:00", end: "18:50", type: "education", title: "LOVB Session 2",
             id: "fri-c2", speakers: true },
-          { start: "18:00", end: "18:50", type: "education", title: "LOVB Session 3",
-            id: "fri-c3", speakers: true },
           { start: "19:15", end: "21:15", type: "meal",
             title: "Small Group Dinner",
-            description: "Get-to-know-you dinner with your small group. Just you and the other coaches!" },
-          { start: "21:00", timeLabel: "Evening · time TBA", type: "social",
+            description: "Get-to-know-you dinner with your small group. Your host will share where you're eating." },
+          { start: "20:30", type: "social",
             title: "adidas Party",
             location: "Location TBA", tbc: true }
         ]
@@ -219,21 +238,41 @@ window.SUMMIT.EVENTS = [
           { start: "08:30", end: "09:30", type: "meal",
             title: "AVCA Breakfast Buffet",
             location: "Hall 4" },
-          { start: "09:00", end: "10:00", type: "education", title: "AVCA Education Sessions",
-            description: "Your LOVB host picks the sessions and takes your group." },
-          { start: "10:15", end: "11:15", type: "education", title: "AVCA Education Sessions",
-            description: "Stick with your host group." },
-          { start: "11:30", end: "12:30", type: "education", title: "AVCA Education Sessions",
-            description: "Stick with your host group." },
-          { start: "12:30", end: "14:00", type: "meal", title: "Lunch + Round Tables",
+          { start: "09:00", end: "10:00", type: "court", title: "AVCA On-Court Sessions",
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "A New Perspective on Fundamentals Your Athletes May Be Missing", location: "Hall 4 · Court 1" },
+              { title: "Canadian Developmental Model: Smashball to Tripleball to Volleyball", location: "Hall 4 · Court 2" }
+            ] },
+          { start: "10:15", end: "11:15", type: "education", title: "AVCA Education Session",
+            tracks: [
+              { title: "I Never Know Which Team I'm Going to Get: A Mental Game Plan for Building a Consistent Volleyball Team", location: "Room 217AB" }
+            ] },
+          { start: "11:30", end: "12:30", type: "court", title: "AVCA On-Court Sessions",
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "Defensive Systems That Work at Speed: From Basic Structure to World-Level Reads", location: "Hall 4 · Court 1" },
+              { title: "PUSH 1 Drill", location: "Hall 4 · Court 2" }
+            ] },
+          { start: "12:30", end: "14:00", type: "meal", title: "LOVB Lunch + Round Tables",
+            location: "Room 212A",
             description: "With your host group." },
           { start: "14:15", end: "15:15", type: "education", title: "AVCA Education Sessions",
-            description: "Stick with your host group." },
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "Read, Move, Angle: Teaching Efficient Serve Receive Beyond Natural Talent", location: "Room 217AB" },
+              { title: "More Than Coaching: The New Responsibilities of a Men's and Women's Volleyball Head Coach", location: "Room 217CD" }
+            ] },
           { start: "15:30", end: "16:30", type: "education", title: "AVCA Education Sessions",
-            description: "Stick with your host group." },
+            description: "Your LOVB host picks the session and takes your group.",
+            tracks: [
+              { title: "Passing Path: 18 Concepts to Dominate Serve Receive", location: "Room 217AB" },
+              { title: "Regaining Momentum: Simple Mindset Tools to Stay Relentless in Matches", location: "Room 217CD" },
+              { title: "Building a Modern Player Development System: Metrics, Technology & Effective Coaching Strategies", location: "Room 214CD" }
+            ] },
           { start: "16:45", end: "18:00", type: "education", title: "LOVB Panel",
             id: "sat-panel", speakers: true },
-          { start: "18:15", end: "20:30", type: "meal",
+          { start: "18:15", end: "20:00", type: "meal",
             title: "Small Group Dinner with Your LOVB Host",
             description: "Dine-around dinner with your small group and host." }
         ]
@@ -245,8 +284,10 @@ window.SUMMIT.EVENTS = [
             title: "Hotel check-out",
             description: "Check out and store your bags at the hotel." },
           { start: "09:00", end: "09:45", type: "meal", title: "Breakfast" },
-          { start: "10:00", end: "11:00", type: "education", title: "AVCA Education Sessions",
-            description: "Your LOVB host picks the sessions and takes your group." },
+          { start: "10:00", end: "11:00", type: "education", title: "AVCA Education Session",
+            tracks: [
+              { title: "Less Talk, Better Play: A Feedback for Pressure Moments", location: "Room 217AB" }
+            ] },
           { start: "11:15", end: "12:15", type: "special", title: "LOVB Closing Session",
             location: "Room 216AB" },
           { start: "14:30", type: "match",

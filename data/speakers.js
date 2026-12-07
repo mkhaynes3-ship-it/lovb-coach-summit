@@ -212,7 +212,7 @@ window.SUMMIT.SPEAKERS = [
     ],
     sessions: [
       { session: "wed-s5", room: "Hall 3 · Court 3", talk: "Read, Move, Angle: Developing Serve Receive" },
-      { session: "fri-c2", room: "Room 212A" }
+      { session: "fri-c1", room: "Room 212A", talk: "From Coaching to Leading: Be the Standard" }
     ]
   },
   {
@@ -335,7 +335,7 @@ window.SUMMIT.SPEAKERS = [
     ],
     sessions: [
       { session: "thu-s8", room: "Hemisfair Ballroom C1", talk: "VolleyKids: The European Framework of U12 Volleyball" },
-      { session: "fri-c3", room: "Room 212A", talk: "VolleyKids: The European Framework of U12 Volleyball" }
+      { session: "fri-c2", room: "Room 212A", talk: "VolleyKids: The European Framework of U12 Volleyball" }
     ]
   },
   {
@@ -384,8 +384,7 @@ window.SUMMIT.SPEAKERS = [
       "A record-setting middle blocker at USC Upstate, she was named to the AVCA Thirty Under 30 class of 2019 and joined the AVCA Board of Directors in 2026."
     ],
     sessions: [
-      { session: "thu-s9", room: "Hemisfair Ballroom C1", talk: "Both Sides of the Net: Moms on Leading Teams and Raising Families" },
-      { session: "fri-c1", room: "Room 212A", talk: "Level Up the Basics: How Serve and Pass Get More Specific as Athletes Climb" }
+      { session: "thu-s9", room: "Hemisfair Ballroom C1", talk: "Both Sides of the Net: Moms on Leading Teams and Raising Families" }
     ]
   },
   {
