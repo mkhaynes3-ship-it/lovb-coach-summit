@@ -41,7 +41,7 @@ window.SUMMIT.SPEAKERS = [
       "Adam Rollman brings a decade of Division I coaching to the club side, with stops at Dartmouth, UAlbany, Missouri State, Central Michigan and Jacksonville along the way.",
       "Named 2019 America East Coaching Staff of the Year after helping UAlbany claim its first conference title in eight years and reach the NCAA Tournament, he has coached six First Team all-conference athletes and now works with coaches and recruits at Roots."
     ],
-    sessions: [{ session: "wed-s2", room: "Room 212A", talk: "How Constraints Make Us Better" }]
+    sessions: [{ session: "wed-s2", room: "Room 212A", talk: "Constraints to Creativity, Limitations to Maximizing Performance" }]
   },
   {
     name: "Alex Simons",
