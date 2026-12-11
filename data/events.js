@@ -122,7 +122,7 @@ window.SUMMIT.EVENTS = [
           { start: "19:00", end: "21:00", type: "match",
             title: "Pro Match: LOVB Austin vs. LOVB Nebraska",
             location: "Frost Bank Arena",
-            description: "Dinner is snacks + drinks at the game. Transportation details coming soon." },
+            description: "Buses leave the bus cove next to the Marriott Rivercenter starting at 5:40 PM. Grab food at pick-up. Bus times are in the FAQ." },
           { start: "20:00", end: "22:15", type: "social",
             title: "AVCA Convention Kick-Off Party + Game Night",
             location: "Location TBA", tbc: true }

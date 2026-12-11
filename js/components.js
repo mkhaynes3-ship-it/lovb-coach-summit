@@ -252,11 +252,17 @@
     const link = question.link
       ? `<a class="faq__link" href="${esc(question.link.href)}"${question.link.external ? ' target="_blank" rel="noopener"' : ""}>${esc(question.link.text)} ${ICONS.arrow}</a>`
       : "";
+    const sections = (question.sections || []).map((sec) => `
+          <div class="faq__sec">
+            <h3 class="faq__sec-head">${esc(sec.heading)}</h3>
+            <ul class="faq__list">${sec.items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+          </div>`).join("");
     return `
       <details class="faq">
         <summary class="faq__q"><span>${esc(question.q)}</span><i class="faq__icon" aria-hidden="true"></i></summary>
         <div class="faq__a">
           <p>${esc(answer)}</p>
+          ${sections}
           ${link}
           ${tbcTag(Array.isArray(question.tbc) ? question.tbc.includes(eventId) : question.tbc, "Details coming soon")}
         </div>

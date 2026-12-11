@@ -14,6 +14,7 @@
    - tbc: true               Not confirmed yet for either Summit (shows a small tag).
    - tbc: ["junior"]         Not confirmed yet for just that Summit.
    - link: { href, text }    Button under the answer (add external: true for other sites).
+   - sections: [{ heading: "Title", items: ["Bullet", ...] }]   Headed bullet lists under the answer.
    ========================================================================== */
 
 window.SUMMIT = window.SUMMIT || {};
@@ -65,9 +66,31 @@ window.SUMMIT.FAQ = [
       {
         q: "Will food be provided?",
         answer: {
-          coach: "Yes. Food and drinks are covered from Tuesday's cocktail hour through Thursday lunch, including the Impact Awards dinner, snacks + drinks at Wednesday's pro match, and Thursday's AVCA breakfast buffet.",
+          coach: "Yes. Food and drinks are covered from Tuesday's cocktail hour through Thursday lunch, including the Impact Awards dinner, food for Wednesday's pro match, and Thursday's AVCA breakfast buffet.",
           junior: "Yes. Breakfast and lunch are on the schedule each day, plus small-group dinners Friday and Saturday."
         }
+      },
+      {
+        q: "How do I get to the pro match?",
+        events: ["coach"],
+        answer: "Buses run from the hotel to Wednesday's pro match at Frost Bank Center and back.",
+        sections: [
+          { heading: "Where to meet the bus", items: [
+            "The bus cove (drive-in area) off Commerce St., next to the Marriott Rivercenter.",
+            "Food will be provided at the pick-up spot for you to grab and take with you."
+          ] },
+          { heading: "Buses to the game", items: [
+            "The first bus departs at 5:40 PM.",
+            "Buses run on a continuous loop, leaving at 5:40, 6:00, 6:20, 6:40, and 7:00 PM.",
+            "Please arrive early. If a bus fills up, it may leave ahead of schedule so we can add more departure times."
+          ] },
+          { heading: "Buses back", items: [
+            "Buses will leave Frost Bank Center at 9:00 PM for anyone who wants to ride back."
+          ] },
+          { heading: "Rideshare / own transportation", items: [
+            "If you'd prefer to get to and from the game on your own, Ubers or other rides are your responsibility to arrange and cover."
+          ] }
+        ]
       },
       {
         q: "How do small groups work?",
