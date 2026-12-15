@@ -133,6 +133,7 @@
   /* ---------- LocationLabel ---------- */
   function LocationLabel(location) {
     if (!location) return "";
+    if (Array.isArray(location)) return location.map(LocationLabel).join("");
     return `<span class="loc">${ICONS.pin}<span>${esc(location)}</span></span>`;
   }
 

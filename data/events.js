@@ -14,7 +14,7 @@
      type:  "session",            // session | court | education | meal | social | special | match | logistics
      title: "Session Title",
      speaker: "Speaker Name",     // optional
-     location: "Room 212A",       // optional — shown as a big location label
+     location: "Room 212A",       // optional — shown as a big location label (use ["A", "B"] for two labels)
      description: "Short line.",  // optional — keep it to one sentence
      icon: "plane",               // optional — override the icon
                                   // (clock, court, notebook, food, glass, star, people, camera, plane)
@@ -74,7 +74,7 @@ window.SUMMIT.EVENTS = [
         items: [
           { start: "14:00", end: "17:00", type: "social", icon: "people",
             title: "Check-In + Registration / Cocktail Hour",
-            location: "Registration: upstairs by the escalator",
+            location: ["Registration: upstairs by the escalator", "Cocktail hour: The LDR & Grotto (River Level)"],
             description: "Registration has moved upstairs by the escalator. Check in there, then head to the cocktail hour at The LDR & Grotto (River Level). Food + drinks are covered from here through Thursday lunch." },
           { start: "18:00", end: "21:00", type: "special",
             title: "Impact Awards Banquet",
