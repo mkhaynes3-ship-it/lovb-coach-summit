@@ -74,8 +74,8 @@ window.SUMMIT.EVENTS = [
         items: [
           { start: "14:00", end: "17:00", type: "social", icon: "people",
             title: "Check-In + Registration / Cocktail Hour",
-            location: ["Registration: upstairs by the escalator", "Cocktail hour: The LDR & Grotto (River Level)"],
-            description: "Registration has moved upstairs by the escalator. Check in there, then head to the cocktail hour at The LDR & Grotto (River Level). Food + drinks are covered from here through Thursday lunch." },
+            location: ["Registration (from 2 PM): upstairs by the escalator", "Cocktail hour (from 4 PM): The LDR & Grotto (River Level)"],
+            description: "Registration opens at 2 PM upstairs by the escalator. Cocktail hour starts at 4 PM at The LDR & Grotto (River Level). Food + drinks are covered from here through Thursday lunch." },
           { start: "18:00", end: "21:00", type: "special",
             title: "Impact Awards Banquet",
             location: "Hemisfair Ballroom C1",
