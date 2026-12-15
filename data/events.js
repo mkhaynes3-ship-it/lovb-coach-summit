@@ -72,10 +72,14 @@ window.SUMMIT.EVENTS = [
       {
         date: "2026-12-15", // Tuesday — Arrival Day
         items: [
-          { start: "14:00", end: "17:00", type: "social", icon: "people",
-            title: "Check-In + Registration / Cocktail Hour",
-            location: ["Registration (from 2 PM): upstairs by the escalator", "Cocktail hour (from 4 PM): The LDR & Grotto (River Level)"],
-            description: "Registration opens at 2 PM upstairs by the escalator. Cocktail hour starts at 4 PM at The LDR & Grotto (River Level). Food + drinks are covered from here through Thursday lunch." },
+          { start: "14:00", end: "17:00", type: "logistics", icon: "people",
+            title: "Check-In + Registration",
+            location: "Upstairs by the escalator",
+            description: "Registration has moved upstairs by the escalator. Check in any time from 2 PM." },
+          { start: "16:00", end: "17:00", type: "social", icon: "glass",
+            title: "Cocktail Hour",
+            location: "The LDR & Grotto (River Level)",
+            description: "Presented by BSN. Meet the group. Food + drinks are covered from here through Thursday lunch." },
           { start: "18:00", end: "21:00", type: "special",
             title: "Impact Awards Banquet",
             location: "Hemisfair Ballroom C1",
