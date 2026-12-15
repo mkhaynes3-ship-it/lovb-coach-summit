@@ -75,7 +75,7 @@ window.SUMMIT.EVENTS = [
           { start: "14:00", end: "17:00", type: "social", icon: "people",
             title: "Check-In + Registration / Cocktail Hour",
             location: "The LDR & Grotto (River Level)",
-            description: "Check in, register, and meet the group. Food + drinks are covered from here through Thursday lunch." },
+            description: "Registration has moved upstairs by the escalator. Check in there, then meet the group at the cocktail hour. Food + drinks are covered from here through Thursday lunch." },
           { start: "18:00", end: "21:00", type: "special",
             title: "Impact Awards Banquet",
             location: "Hemisfair Ballroom C1",
@@ -189,7 +189,8 @@ window.SUMMIT.EVENTS = [
           { start: "07:30", end: "08:30", type: "social",
             title: "Fellowship of Christian Athletes Coaches Breakfast",
             description: "Optional." },
-          { start: "09:00", end: "09:15", type: "meal", title: "Breakfast" },
+          { start: "09:00", end: "09:15", type: "meal", title: "Breakfast",
+            location: "Room 212A" },
           { start: "09:30", end: "10:30", type: "education", title: "AVCA Education Sessions",
             description: "Your LOVB host picks the session and takes your group.",
             tracks: [

@@ -34,7 +34,7 @@ window.SUMMIT.FAQ = [
       {
         q: "Where and when do I check in?",
         answer: {
-          coach: "Tuesday, 2–5 PM at The LDR & Grotto on the convention center's River Level. Check-in, registration and cocktail hour all happen together.",
+          coach: "Tuesday, 2–5 PM. Registration has moved upstairs by the escalator. The cocktail hour is at The LDR & Grotto on the convention center's River Level.",
           junior: "Thursday, December 17, 5:30–9 PM in the San Antonio Marriott Rivercenter lobby."
         }
       },

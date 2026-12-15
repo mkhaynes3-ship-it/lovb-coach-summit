@@ -302,7 +302,7 @@ window.SUMMIT.SPEAKERS = [
       "She speaks to teams, coaches and organizations nationwide on team culture, communication and leadership, and is the author of Win Deep: Rooted Insights on Team Culture."
     ],
     sessions: [
-      { session: "thu-s7", room: "Room 212A", talk: "Win Deep: Bring Your Team Culture to Life" },
+      { session: "thu-s9", room: "Room 212A", talk: "Win Deep: Bring Your Team Culture to Life" },
       { session: "sat-panel", room: "Room 212A" }
     ]
   },
@@ -421,7 +421,7 @@ window.SUMMIT.SPEAKERS = [
       "Kristen Kelsay returned to her alma mater as Michigan State's head coach in December 2024, and her first season brought the program's most wins since 2017.",
       "A two-time captain and Academic All-American setter for the Spartans, she is an AVCA Thirty Under 30 honoree."
     ],
-    sessions: [{ session: "thu-s9", room: "Room 212A", talk: "The Importance of Values in Leadership" }]
+    sessions: [{ session: "thu-s7", room: "Room 212A", talk: "The Importance of Values in Leadership" }]
   },
   {
     name: "TJ Sanders",
