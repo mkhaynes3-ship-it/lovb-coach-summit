@@ -91,11 +91,11 @@ window.SUMMIT.EVENTS = [
         items: [
           { start: "07:30", end: "08:30", type: "meal",
             title: "Breakfast",
-            location: "Hemisfair Ballroom C1 Prefunction",
+            location: "Room 214AB",
             description: "Grab-and-go continental breakfast." },
           { start: "07:30", end: "08:30", type: "social",
             title: "LOVB Christian Coaches Breakfast + Fellowship",
-            location: "Room 214AB",
+            location: "Room 207AB",
             description: "Optional. Grab-and-go breakfast available." },
           { start: "07:31", timeLabel: "All day", type: "logistics", icon: "camera",
             title: "Headshots",
