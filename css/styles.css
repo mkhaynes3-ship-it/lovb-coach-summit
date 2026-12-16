@@ -77,6 +77,13 @@ svg { width: 1em; height: 1em; flex: none; }
   background: var(--navy);
   padding-top: env(safe-area-inset-top);
 }
+.announce { background: var(--lime-bright); color: var(--navy); }
+.announce__inner { display: flex; align-items: flex-start; gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+.announce__inner p { margin: 0; font-size: 15px; line-height: 1.35; }
+.announce__tag {
+  flex: none; background: var(--navy); color: var(--lime-bright); border-radius: 4px;
+  font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; margin-top: 1px;
+}
 .nav__inner { height: var(--nav-h); display: flex; align-items: center; }
 .nav__links { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .nav__links a {

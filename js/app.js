@@ -207,7 +207,29 @@
     if (empty) empty.hidden = !q || !!document.querySelector(".spk-group:not([hidden])");
   }
 
+  /* ---------- announcement banner (data: S.ANNOUNCEMENTS) ---------- */
+  function renderBanner() {
+    let el = document.getElementById("announce");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "announce";
+      document.querySelector(".nav").insertAdjacentElement("afterend", el);
+    }
+    const now = centralNow();
+    const nowKey = `${now.date}T${String(Math.floor(now.minutes / 60)).padStart(2, "0")}:${String(now.minutes % 60).padStart(2, "0")}`;
+    const list = (S.ANNOUNCEMENTS || []).filter((a) =>
+      (!a.events || a.events.includes(state.eventId)) && (!a.until || nowKey < a.until));
+    el.innerHTML = list.map((a) => `
+      <div class="announce" role="status">
+        <div class="wrap announce__inner">
+          <span class="announce__tag">Update</span>
+          <p>${a.title ? `<strong>${ui.esc(a.title)}</strong> ` : ""}${ui.esc(a.text)}</p>
+        </div>
+      </div>`).join("");
+  }
+
   function render() {
+    renderBanner();
     renderEventSwitch();
     if (page === "schedule") renderSchedule();
     if (page === "faq") renderFaq();

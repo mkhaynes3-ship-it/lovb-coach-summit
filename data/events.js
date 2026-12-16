@@ -47,6 +47,14 @@ window.SUMMIT = window.SUMMIT || {};
 /* Set to false to hide the small "TBC" tags on the live site. */
 window.SUMMIT.SHOW_TBC_TAGS = true;
 
+/* Announcement banners (top of every page).
+   events: which Summit sees it. until: hides after this Central Time (YYYY-MM-DDTHH:MM). */
+window.SUMMIT.ANNOUNCEMENTS = [
+  { events: ["coach"], until: "2026-12-16T10:00",
+    title: "Missed registration?",
+    text: "Registration is Wednesday at 7:30 AM outside Room 210A." }
+];
+
 /* Shared venue info (used by both events). */
 window.SUMMIT.VENUE = {
   name: "Henry B. González Convention Center",
@@ -92,11 +100,11 @@ window.SUMMIT.EVENTS = [
           { start: "07:30", end: "08:30", type: "meal",
             title: "Breakfast",
             location: "Hemisfair Ballroom C1 Prefunction",
-            description: "Grab-and-go continental breakfast." },
+            description: "Grab-and-go continental breakfast, only served in front of Hemisfair Ballroom C1. Eat wherever you like, or bring it to the Christian Coaches Breakfast in Room 207AB." },
           { start: "07:30", end: "08:30", type: "social",
             title: "LOVB Christian Coaches Breakfast + Fellowship",
             location: "Room 207AB",
-            description: "Optional. Grab-and-go breakfast available." },
+            description: "Optional. Pick up your grab-and-go breakfast in front of Hemisfair Ballroom C1 (the only food pick-up), then bring it to Room 207AB." },
           { start: "07:31", timeLabel: "All day", type: "logistics", icon: "camera",
             title: "Headshots",
             location: "Room 213A",
