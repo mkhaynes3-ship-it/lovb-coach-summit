@@ -50,9 +50,9 @@ window.SUMMIT.SHOW_TBC_TAGS = true;
 /* Announcement banners (top of every page).
    events: which Summit sees it. until: hides after this Central Time (YYYY-MM-DDTHH:MM). */
 window.SUMMIT.ANNOUNCEMENTS = [
-  { events: ["coach"], until: "2026-12-16T10:00",
-    title: "Missed registration?",
-    text: "Registration is Wednesday at 7:30 AM outside Room 210A." }
+  { events: ["coach"], until: "2026-12-16T19:00",
+    title: "Wednesday dinner + pro match:",
+    text: "Grab dinner and hop on the bus to Frost Bank Arena from 5:40 PM outside the Marriott Rivercenter, 101 Bowie St." }
 ];
 
 /* Shared venue info (used by both events). */
@@ -131,10 +131,14 @@ window.SUMMIT.EVENTS = [
             id: "wed-s5", speakers: true },
           { start: "17:00", end: "17:50", type: "court", title: "Session 6",
             id: "wed-s6", speakers: true },
+          { start: "17:40", end: "19:00", type: "meal",
+            title: "Dinner + Bus to Frost Bank Arena",
+            location: "Outside the Marriott Rivercenter · 101 Bowie St.",
+            description: "Grab dinner at the bus pick-up, then ride to the pro match. Buses leave at 5:40, 6:00, 6:20, 6:40 and 7:00 PM. Arrive early: a full bus may leave ahead of schedule." },
           { start: "19:00", end: "21:00", type: "match",
             title: "Pro Match: LOVB Austin vs. LOVB Nebraska",
             location: "Frost Bank Arena",
-            description: "Buses leave the bus cove next to the Marriott Rivercenter starting at 5:40 PM. Grab food at pick-up. Bus times are in the FAQ." },
+            description: "Buses back to the hotel leave at 9:00 PM. Bus details are in the FAQ." },
           { start: "20:00", end: "22:15", type: "social",
             title: "AVCA Convention Kick-Off Party + Game Night",
             location: "Location TBA", tbc: true }

@@ -76,7 +76,7 @@ window.SUMMIT.FAQ = [
         answer: "Buses run from the hotel to Wednesday's pro match at Frost Bank Center and back.",
         sections: [
           { heading: "Where to meet the bus", items: [
-            "The bus cove (drive-in area) off Commerce St., next to the Marriott Rivercenter.",
+            "Outside the Marriott Rivercenter, 101 Bowie St., at the bus cove (drive-in area) off Commerce St.",
             "Food will be provided at the pick-up spot for you to grab and take with you."
           ] },
           { heading: "Buses to the game", items: [
