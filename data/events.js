@@ -116,9 +116,9 @@ window.SUMMIT.EVENTS = [
           { start: "10:00", end: "10:50", type: "education", title: "Session 2",
             id: "wed-s2", speakers: true },
           { start: "11:00", end: "11:50", type: "meal",
-            title: "Chase Lunch & Learn",
+            title: "For the LOVB of Financial Health: Let’s ACE it!",
             location: "Hemisfair Ballroom C1",
-            description: "Lunch with a presentation from Chase. All attendees." },
+            description: "Chase Lunch & Learn: lunch with a presentation from Chase. All attendees." },
           { start: "12:00", end: "13:45", type: "match",
             title: "Team Practices",
             location: "Alamodome",
@@ -213,9 +213,9 @@ window.SUMMIT.EVENTS = [
             tracks: [
               { title: "Vision Training for Volleyball", location: "Room 217AB" }
             ] },
-          { start: "12:00", end: "13:00", type: "meal", title: "Chase Lunch & Learn",
+          { start: "12:00", end: "13:00", type: "meal", title: "For the LOVB of Financial Health: Let’s ACE it!",
             location: "Room 212A",
-            description: "With your host group." },
+            description: "Chase Lunch & Learn with your host group." },
           { start: "13:15", end: "14:15", type: "education", title: "AVCA Education Sessions",
             description: "Your LOVB host picks the session and takes your group.",
             tracks: [
