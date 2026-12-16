@@ -266,15 +266,6 @@ window.SUMMIT.SPEAKERS = [
     sessions: [{ session: "wed-s5", room: "Room 214AB" }]
   },
   {
-    name: "Rachel Ferguson",
-    title: "Associate Head Coach & Recruiting Coordinator, UNC Chapel Hill Volleyball",
-    bio: [
-      "Rachel Ferguson joined Carolina Volleyball in 2023 and leads the program's recruiting, following four seasons at Lipscomb.",
-      "A four-year setter at Heidelberg University, she has worked with the USA Volleyball Collegiate National Team and was named to the AVCA Thirty Under 30 class of 2021."
-    ],
-    sessions: [{ session: "wed-s6", room: "Hall 3 · Court 3", talk: "Setting" }]
-  },
-  {
     name: "Amir Lugo-Rodriguez",
     title: "Assistant Coach, Long Beach State Men's Volleyball · SC Rockstar Volleyball Club",
     bio: [
