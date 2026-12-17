@@ -96,7 +96,7 @@ window.SUMMIT.SPEAKERS = [
       "Brian Thornton is an assistant coach for LOVB Austin and a 2012 U.S. Olympian who went to the London Games as a setter. With Team USA he won gold at the 2009 and 2010 Pan American Cups and later served as a national team assistant coach, including with the U.S. Men through the Tokyo Olympics.",
       "At UC Irvine he was a two-time All-American, won the 2007 national championship and graduated as the program's all-time assists leader."
     ],
-    sessions: [{ session: "wed-s3", room: "Room 214AB", talk: "Presenting with Max Holt" }]
+    sessions: [{ session: "wed-s3", room: "Room 214AB", talk: "Story-Time with Maxwell Holt and Brian Thornton: An Exploration of Being Yourself as a Coach So Your Players Can Too" }]
   },
   {
     name: "Max Holt",
@@ -105,7 +105,7 @@ window.SUMMIT.SPEAKERS = [
       "Max Holt starred as a middle blocker for the U.S. Men's National Team after leading Penn State to the 2008 NCAA title and earning multiple AVCA First Team All-American honors.",
       "He represented the U.S. at three straight Olympics, winning bronze in 2016 and 2024, along with gold at the FIVB World League and World Cup and a pro career in Italy, Russia and China."
     ],
-    sessions: [{ session: "wed-s3", room: "Room 214AB", talk: "Presenting with Brian Thornton" }]
+    sessions: [{ session: "wed-s3", room: "Room 214AB", talk: "Story-Time with Maxwell Holt and Brian Thornton: An Exploration of Being Yourself as a Coach So Your Players Can Too" }]
   },
 
   /* ---------------- Wednesday · Session 4 ---------------- */
@@ -233,7 +233,7 @@ window.SUMMIT.SPEAKERS = [
       "In more than two decades at West Florida, Melissa Wolter has become the winningest coach in Gulf South Conference history, with 14 conference tournament titles, 17 regular-season titles and 19 straight NCAA Tournament appearances.",
       "She has coached 32 AVCA All-Americans, been named GSC Coach of the Year ten times and spent 17 years in the USA Volleyball High Performance pipeline."
     ],
-    sessions: [{ session: "wed-s6", room: "Room 212A", talk: "Presenting with Haley Case" }]
+    sessions: [{ session: "wed-s6", room: "Room 212A", talk: "Match Management: Preparation, Adjustments, and Using Data" }]
   },
   {
     name: "Haley Case",
@@ -243,7 +243,7 @@ window.SUMMIT.SPEAKERS = [
       "Before UIndy, she was the 2021 AVCA Assistant Coach of the Year at West Florida. A three-time All-American middle blocker at Wheeling, she won the 2015 NCAA Division II national championship, was named 2016 Atlantic Region Player of the Year and later played professionally in Germany."
     ],
     sessions: [
-      { session: "wed-s6", room: "Room 212A", talk: "Presenting with Melissa Wolter" },
+      { session: "wed-s6", room: "Room 212A", talk: "Match Management: Preparation, Adjustments, and Using Data" },
       { session: "thu-s9", room: "Hemisfair Ballroom C1", talk: "Both Sides of the Net: Moms on Leading Teams and Raising Families" }
     ]
   },
@@ -263,7 +263,7 @@ window.SUMMIT.SPEAKERS = [
       "Now in his seventh season leading Texas State, Sean Huiet is 134-59 overall and became the fastest head coach in program history to reach 100 wins.",
       "He has taken the Bobcats to back-to-back NCAA Tournaments and, counting 14 seasons on staff in San Marcos, has been part of 12 conference championships."
     ],
-    sessions: [{ session: "wed-s5", room: "Room 214AB" }]
+    sessions: [{ session: "wed-s5", room: "Room 214AB", talk: "Less Talk, More Reps: Building an Athlete-Led Gym" }]
   },
   {
     name: "Amir Lugo-Rodriguez",
@@ -294,7 +294,7 @@ window.SUMMIT.SPEAKERS = [
     ],
     sessions: [
       { session: "thu-s9", room: "Room 212A", talk: "Win Deep: Bring Your Team Culture to Life" },
-      { session: "sat-panel", room: "Room 212A" }
+      { session: "sat-panel", room: "Room 212A", talk: "LOVB Classroom Panel" }
     ]
   },
   {
@@ -304,7 +304,7 @@ window.SUMMIT.SPEAKERS = [
       "Named Utah's head coach in December 2025, Alyssa D'Errico helped take the Utes from 11-19 to 25-6 in a single year as associate head coach.",
       "A libero at Penn State, she won four straight NCAA titles (2007–2010) and was named 2011 NCAA Woman of the Year."
     ],
-    sessions: [{ session: "thu-s7", room: "AVCA Hall 4 Court" }]
+    sessions: [{ session: "thu-s7", room: "AVCA Hall 4 Court", talk: "On-Court Session" }]
   },
   {
     name: "Hudson Bates",

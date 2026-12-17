@@ -41,7 +41,7 @@ window.SUMMIT.FAQ = [
       {
         q: "When does the Summit end?",
         answer: {
-          coach: "The Closing Session wraps up Thursday, December 17 at 3 PM. NCAA Semifinals follow that evening at the Alamodome.",
+          coach: "Thursday, December 17. The last session, Session 9, ends at 1:30 PM. There is no afternoon Closing Session; the pro merch giveaway follows the 9 AM Large Group Session. NCAA Semifinals are that evening at the Alamodome.",
           junior: "The LOVB Closing Session is Sunday, December 20 at 11:15 AM, followed by the NCAA Championship Match at 2:30 PM."
         }
       }

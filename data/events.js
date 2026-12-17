@@ -50,9 +50,9 @@ window.SUMMIT.SHOW_TBC_TAGS = true;
 /* Announcement banners (top of every page).
    events: which Summit sees it. until: hides after this Central Time (YYYY-MM-DDTHH:MM). */
 window.SUMMIT.ANNOUNCEMENTS = [
-  { events: ["coach"], until: "2026-12-16T19:00",
-    title: "Wednesday dinner + pro match:",
-    text: "Grab dinner and hop on the bus to Frost Bank Arena from 5:40 PM outside the Marriott Rivercenter, 101 Bowie St." }
+  { events: ["coach"], until: "2026-12-17T10:00",
+    title: "Thursday update:",
+    text: "No Closing Session this afternoon. Join the 9:00 AM Large Group Session with the Foundation in Hemisfair Ballroom C1, followed by the pro merch giveaway." }
 ];
 
 /* Shared venue info (used by both events). */
@@ -151,9 +151,9 @@ window.SUMMIT.EVENTS = [
             title: "AVCA Breakfast Buffet",
             location: "The LDR & Grotto (River Level)" },
           { start: "09:00", end: "09:50", type: "special",
-            title: "Large Group Session",
+            title: "Large Group Session + Pro Merch Giveaway",
             location: "Hemisfair Ballroom C1",
-            description: "All attendees." },
+            description: "All attendees. Foundation session, followed by the pro merch giveaway. This replaces the afternoon Closing Session." },
           { start: "10:00", end: "10:50", type: "court", title: "Session 7",
             id: "thu-s7", speakers: true },
           { start: "11:00", end: "11:50", type: "court", title: "Session 8",
@@ -163,10 +163,6 @@ window.SUMMIT.EVENTS = [
             location: "Hemisfair Ballroom C1" },
           { start: "12:45", end: "13:30", type: "court", title: "Session 9",
             id: "thu-s9", speakers: true },
-          { start: "14:00", end: "15:00", type: "special",
-            title: "Closing Session",
-            location: "Hemisfair Ballroom C1",
-            description: "Wrap-up and pro merch giveaway." },
           { start: "17:30", type: "match",
             title: "NCAA Semifinal 1",
             location: "Alamodome" },
