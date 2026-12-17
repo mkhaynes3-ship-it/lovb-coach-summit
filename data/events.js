@@ -55,7 +55,10 @@ window.SUMMIT.ANNOUNCEMENTS = [
     text: "Enter through the same doors, then take the doors on the far left to get to Hall 3. We're in Hall 3 today. See you soon on the court!" },
   { events: ["coach"], until: "2026-12-17T23:59",
     title: "Reminder:",
-    text: "Make sure you have your AVCA badge." }
+    text: "Make sure you have your AVCA badge." },
+  { events: ["junior"], until: "2026-12-18T09:00",
+    title: "Check-in update:",
+    text: "Junior Summit check-in is tomorrow morning (Friday), not tonight. 7:30–9 AM in Room 210A." }
 ];
 
 /* Shared venue info (used by both events). */
@@ -193,15 +196,18 @@ window.SUMMIT.EVENTS = [
       {
         date: "2026-12-17", // Thursday — Arrival Day
         items: [
-          { start: "17:30", end: "21:00", type: "logistics", icon: "people",
-            title: "Arrival + Check-In",
-            location: "Marriott Rivercenter Lobby",
-            description: "Get settled and meet the crew. Programming starts Friday morning." }
+          { start: "17:30", end: "21:00", timeLabel: "Arrival Day", type: "logistics", icon: "people",
+            title: "Arrive in San Antonio",
+            description: "Get settled. Check-in is tomorrow (Friday) morning, 7:30–9 AM in Room 210A." }
         ]
       },
       {
         date: "2026-12-18", // Friday — Junior Summit programming starts
         items: [
+          { start: "07:30", end: "09:00", type: "logistics", icon: "people",
+            title: "Check-In + Registration",
+            location: "Room 210A",
+            description: "Check in any time from 7:30 to 9 AM." },
           { start: "07:30", end: "08:30", type: "social",
             title: "Fellowship of Christian Athletes Coaches Breakfast",
             description: "Optional." },

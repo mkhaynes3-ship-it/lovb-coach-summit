@@ -28,14 +28,14 @@ window.SUMMIT.FAQ = [
         q: "When should I arrive?",
         answer: {
           coach: "Tuesday, December 15. Check-in and registration open at 2 PM, the cocktail hour starts at 4 PM, and the Impact Awards Banquet runs 6–9 PM.",
-          junior: "Thursday, December 17. Check-in is 5:30–9 PM in the Marriott Rivercenter lobby. Programming starts Friday with breakfast at 9 AM."
+          junior: "Thursday, December 17. Check-in is Friday morning, 7:30–9 AM in Room 210A. Programming starts Friday with breakfast at 9 AM."
         }
       },
       {
         q: "Where and when do I check in?",
         answer: {
           coach: "Tuesday, 2–5 PM. Registration has moved upstairs by the escalator. The cocktail hour starts at 4 PM at The LDR & Grotto on the convention center's River Level.",
-          junior: "Thursday, December 17, 5:30–9 PM in the San Antonio Marriott Rivercenter lobby."
+          junior: "Friday, December 18, 7:30–9 AM in Room 210A."
         }
       },
       {
