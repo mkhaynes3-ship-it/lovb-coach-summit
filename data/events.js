@@ -52,7 +52,10 @@ window.SUMMIT.SHOW_TBC_TAGS = true;
 window.SUMMIT.ANNOUNCEMENTS = [
   { events: ["coach"], until: "2026-12-17T13:30",
     title: "AVCA Beach Court + AVCA Court 2:",
-    text: "Enter through the same doors, then take the doors on the far left to get to Hall 3. We're in Hall 3 today. See you soon on the court!" }
+    text: "Enter through the same doors, then take the doors on the far left to get to Hall 3. We're in Hall 3 today. See you soon on the court!" },
+  { events: ["coach"], until: "2026-12-17T23:59",
+    title: "Reminder:",
+    text: "Make sure you have your AVCA badge." }
 ];
 
 /* Shared venue info (used by both events). */
