@@ -304,7 +304,7 @@ window.SUMMIT.SPEAKERS = [
       "Named Utah's head coach in December 2025, Alyssa D'Errico helped take the Utes from 11-19 to 25-6 in a single year as associate head coach.",
       "A libero at Penn State, she won four straight NCAA titles (2007–2010) and was named 2011 NCAA Woman of the Year."
     ],
-    sessions: [{ session: "thu-s7", room: "AVCA Hall 4 Court", talk: "On-Court Session" }]
+    sessions: [{ session: "thu-s7", room: "AVCA Hall 4 Court", talk: "On Court" }]
   },
   {
     name: "Hudson Bates",
@@ -325,8 +325,8 @@ window.SUMMIT.SPEAKERS = [
       "After eight seasons in Poland's PlusLiga, he returned to Ohio State as an assistant coach in 2026. The AVCA's International Player of the Year award bears his name."
     ],
     sessions: [
-      { session: "thu-s8", room: "Hemisfair Ballroom C1", talk: "VolleyKids: The European Framework of U12 Volleyball" },
-      { session: "fri-c2", room: "Room 212A", talk: "VolleyKids: The European Framework of U12 Volleyball" }
+      { session: "thu-s8", room: "Hemisfair Ballroom C1", talk: "VolleyKids - The European Framework of U12 Volleyball" },
+      { session: "fri-c2", room: "Room 212A", talk: "VolleyKids - The European Framework of U12 Volleyball" }
     ]
   },
   {
@@ -336,7 +336,7 @@ window.SUMMIT.SPEAKERS = [
       "A San Diego native, Jimmy Lundgren joined UC San Diego in 2026 after six seasons at the University of San Diego, where the Toreros made five NCAA Tournaments and the 2022 Final Four.",
       "A two-time AVCA Thirty Under 30 honoree, he has helped develop a National Player of the Year and 15 All-Americans."
     ],
-    sessions: [{ session: "thu-s8", room: "Room 212A", talk: "Facing Adversity Head On: Life Lessons from a Car Crash" }]
+    sessions: [{ session: "thu-s8", room: "Room 212A", talk: "Facing Adversity Head On - Life Lessons From a Car Crash" }]
   },
   {
     name: "Karmen \"Kiki\" Kočar",
@@ -345,7 +345,7 @@ window.SUMMIT.SPEAKERS = [
       "Kiki Kočar joined LOVB Nebraska for 2026-27 after five seasons as Giannis Athanasopoulos's first assistant at Vasas Óbuda, winning five straight Hungarian league titles.",
       "A setter who played professionally for more than 15 years across Europe, she represented Slovenia internationally."
     ],
-    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 Court", talk: "Out-of-System Setting and Recycling" }]
+    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 Court", talk: "Out of System Setting and Recycling" }]
   },
   {
     name: "Dennis Del Valle",
@@ -354,7 +354,7 @@ window.SUMMIT.SPEAKERS = [
       "Dennis Del Valle joined LOVB Nebraska's staff for 2026-27. At Penn State he was a four-time AVCA All-American, an NCAA champion and the program's career digs leader.",
       "A longtime libero for Puerto Rico, he won a NORCECA Continental Championship and played in three World Championships."
     ],
-    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 Court", talk: "Out-of-System Setting and Recycling" }]
+    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 Court", talk: "Out of System Setting and Recycling" }]
   },
   {
     name: "TJ Staples",
@@ -363,7 +363,7 @@ window.SUMMIT.SPEAKERS = [
       "TJ Staples is Executive Director at DaKine Volleyball Club and the 2023 USAV Hall of Fame Girls Beach Coach of the Year, with multiple national titles and over 70 athletes placed in top Division I beach programs.",
       "His science-backed coaching helps players move smarter, faster and more efficiently on the sand."
     ],
-    sessions: [{ session: "thu-s8", room: "AVCA Beach Court", talk: "Small Courts, Big Reps: Training Large Without Sacrificing Quality" }]
+    sessions: [{ session: "thu-s8", room: "AVCA Beach Court", talk: "Small Courts, Big Reps - Training Large Without Sacrificing Quality" }]
   },
 
   /* ---------------- Thursday · Session 9 ---------------- */

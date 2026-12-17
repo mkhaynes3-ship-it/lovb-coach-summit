@@ -148,12 +148,13 @@ window.SUMMIT.EVENTS = [
         date: "2026-12-17", // Thursday
         items: [
           { start: "08:00", end: "09:00", type: "meal",
-            title: "AVCA Breakfast Buffet",
-            location: "The LDR & Grotto (River Level)" },
+            title: "AVCA Breakfast",
+            location: "The LDR & Grotto (River Level)",
+            description: "Continental breakfast, grab and go." },
           { start: "09:00", end: "09:50", type: "special",
             title: "Large Group Session + Pro Merch Giveaway",
             location: "Hemisfair Ballroom C1",
-            description: "All attendees. Foundation session, followed by the pro merch giveaway. This replaces the afternoon Closing Session." },
+            description: "All attendees. Foundation (20 min) and BSN (10 min), followed by the pro merch giveaway. This replaces the afternoon Closing Session." },
           { start: "10:00", end: "10:50", type: "court", title: "Session 7",
             id: "thu-s7", speakers: true },
           { start: "11:00", end: "11:50", type: "court", title: "Session 8",
