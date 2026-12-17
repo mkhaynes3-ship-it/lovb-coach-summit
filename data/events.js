@@ -222,7 +222,7 @@ window.SUMMIT.EVENTS = [
             ] },
           { start: "12:00", end: "13:00", type: "meal", title: "For the LOVB of Financial Health: Let’s ACE it!",
             location: "Room 212A",
-            description: "Chase Lunch & Learn with your host group." },
+            description: "Required for all attendees. Chase Lunch & Learn with your host group." },
           { start: "13:15", end: "14:15", type: "education", title: "AVCA Education Sessions",
             description: "Your LOVB host picks the session and takes your group.",
             tracks: [
