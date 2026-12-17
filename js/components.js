@@ -134,6 +134,9 @@
   function LocationLabel(location) {
     if (!location) return "";
     if (Array.isArray(location)) return location.map(LocationLabel).join("");
+    if (typeof location === "object") {
+      return `<a class="loc loc--link" href="${esc(location.href)}" target="_blank" rel="noopener">${ICONS.pin}<span>${esc(location.text)}</span><span class="loc__map" aria-hidden="true">Map ↗</span></a>`;
+    }
     return `<span class="loc">${ICONS.pin}<span>${esc(location)}</span></span>`;
   }
 

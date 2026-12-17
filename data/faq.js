@@ -122,7 +122,7 @@ window.SUMMIT.FAQ = [
         q: "What should I wear?",
         answer: {
           coach: "Think about what you'd wear to a tournament. Comfortable and put-together, not business professional. The Impact Awards Banquet is semi-formal attire.",
-          junior: "Think about what you'd wear to a tournament. Comfortable and put-together, not business professional. The adidas party is casual."
+          junior: "Think about what you'd wear to a tournament. Comfortable and put-together, not business professional. The adidas party at the Texas River Bar is casual."
         }
       }
     ]

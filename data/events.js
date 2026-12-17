@@ -250,7 +250,8 @@ window.SUMMIT.EVENTS = [
             description: "Get-to-know-you dinner with your small group. Your host will share where you're eating." },
           { start: "20:30", type: "social",
             title: "adidas Party",
-            location: "Location TBA", tbc: true }
+            location: { text: "Texas River Bar", href: "https://www.google.com/maps/search/?api=1&query=Texas+River+Bar+San+Antonio+TX" },
+            description: "At the Texas River Bar. Tap the location for directions." }
         ]
       },
       {

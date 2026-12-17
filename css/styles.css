@@ -231,6 +231,8 @@ svg { width: 1em; height: 1em; flex: none; }
   padding: 7px 11px 7px 9px; border-radius: 4px;
 }
 .loc svg { font-size: 15px; }
+.loc--link { text-decoration: none; }
+.loc__map { margin-left: 4px; padding-left: 7px; border-left: 1px solid currentColor; text-decoration: underline; text-underline-offset: 2px; }
 
 /* Simultaneous sessions */
 .tracks { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; width: 100%; }
