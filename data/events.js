@@ -52,7 +52,10 @@ window.SUMMIT.SHOW_TBC_TAGS = true;
 window.SUMMIT.ANNOUNCEMENTS = [
   { events: ["coach"], until: "2026-12-17T10:00",
     title: "Thursday update:",
-    text: "No Closing Session this afternoon. Join the 9:00 AM Large Group Session with the Foundation in Hemisfair Ballroom C1, followed by the pro merch giveaway." }
+    text: "No Closing Session this afternoon. Join the 9:00 AM Large Group Session with the Foundation in Hemisfair Ballroom C1, followed by the pro merch giveaway." },
+  { events: ["coach"], until: "2026-12-17T13:30",
+    title: "On-court sessions today:",
+    text: "All Thursday on-court sessions are on AVCA Hall 4 · Court 2 and the AVCA Beach Court." }
 ];
 
 /* Shared venue info (used by both events). */

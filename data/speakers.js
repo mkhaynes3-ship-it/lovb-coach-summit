@@ -304,7 +304,7 @@ window.SUMMIT.SPEAKERS = [
       "Named Utah's head coach in December 2025, Alyssa D'Errico helped take the Utes from 11-19 to 25-6 in a single year as associate head coach.",
       "A libero at Penn State, she won four straight NCAA titles (2007–2010) and was named 2011 NCAA Woman of the Year."
     ],
-    sessions: [{ session: "thu-s7", room: "AVCA Hall 4 Court", talk: "On Court" }]
+    sessions: [{ session: "thu-s7", room: "AVCA Hall 4 · Court 2", talk: "On Court" }]
   },
   {
     name: "Hudson Bates",
@@ -345,7 +345,7 @@ window.SUMMIT.SPEAKERS = [
       "Kiki Kočar joined LOVB Nebraska for 2026-27 after five seasons as Giannis Athanasopoulos's first assistant at Vasas Óbuda, winning five straight Hungarian league titles.",
       "A setter who played professionally for more than 15 years across Europe, she represented Slovenia internationally."
     ],
-    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 Court", talk: "Out of System Setting and Recycling" }]
+    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 · Court 2", talk: "Out of System Setting and Recycling" }]
   },
   {
     name: "Dennis Del Valle",
@@ -354,7 +354,7 @@ window.SUMMIT.SPEAKERS = [
       "Dennis Del Valle joined LOVB Nebraska's staff for 2026-27. At Penn State he was a four-time AVCA All-American, an NCAA champion and the program's career digs leader.",
       "A longtime libero for Puerto Rico, he won a NORCECA Continental Championship and played in three World Championships."
     ],
-    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 Court", talk: "Out of System Setting and Recycling" }]
+    sessions: [{ session: "thu-s8", room: "AVCA Hall 4 · Court 2", talk: "Out of System Setting and Recycling" }]
   },
   {
     name: "TJ Staples",
@@ -421,6 +421,6 @@ window.SUMMIT.SPEAKERS = [
       "A two-time Olympian for Canada, TJ Sanders is offensive coordinator and setter coach for Canada's Women's National Team, which qualified for its first Olympics in 32 years.",
       "He founded the mental performance business Elite Resilience and VYLO Volleyball, a player and coach development platform."
     ],
-    sessions: [{ session: "thu-s9", room: "AVCA Hall 4 Court", talk: "Becoming a More Technically Efficient Setter" }]
+    sessions: [{ session: "thu-s9", room: "AVCA Hall 4 · Court 2", talk: "Becoming a More Technically Efficient Setter" }]
   }
 ];
