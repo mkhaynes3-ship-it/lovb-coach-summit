@@ -28,7 +28,7 @@ window.SUMMIT.FAQ = [
         q: "When should I arrive?",
         answer: {
           coach: "Tuesday, December 15. Check-in and registration open at 2 PM, the cocktail hour starts at 4 PM, and the Impact Awards Banquet runs 6–9 PM.",
-          junior: "Thursday, December 17. Check-in is Friday morning, 7:30–9 AM in Room 210A. Programming starts Friday with breakfast at 9 AM."
+          junior: "Thursday, December 17. Check-in is Friday morning, 7:30–9 AM in Room 210A. Programming starts Friday with breakfast at 8 AM."
         }
       },
       {

@@ -50,6 +50,8 @@
   function initialEventId() {
     const fromUrl = new URLSearchParams(location.search).get("event");
     if (findEvent(fromUrl)) return fromUrl;
+    // Forced default (e.g. after the Coach Summit ends): ignore the saved choice.
+    if (findEvent(S.DEFAULT_EVENT)) return S.DEFAULT_EVENT;
     const saved = store.get("summit-event");
     if (findEvent(saved)) return saved;
     // If today is a Junior-only day, open Junior first.

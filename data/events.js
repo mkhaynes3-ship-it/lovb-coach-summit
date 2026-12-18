@@ -47,6 +47,9 @@ window.SUMMIT = window.SUMMIT || {};
 /* Set to false to hide the small "TBC" tags on the live site. */
 window.SUMMIT.SHOW_TBC_TAGS = true;
 
+/* Every visit opens this Summit first, unless the link says ?event=… (Coach Summit is over). */
+window.SUMMIT.DEFAULT_EVENT = "junior";
+
 /* Announcement banners (top of every page).
    events: which Summit sees it. until: hides after this Central Time (YYYY-MM-DDTHH:MM). */
 window.SUMMIT.ANNOUNCEMENTS = [
@@ -58,7 +61,7 @@ window.SUMMIT.ANNOUNCEMENTS = [
     text: "Make sure you have your AVCA badge." },
   { events: ["junior"], until: "2026-12-18T09:00",
     title: "Check-in update:",
-    text: "Junior Summit check-in is tomorrow morning (Friday), not tonight. 7:30–9 AM in Room 210A." }
+    text: "Junior Summit check-in is Friday morning, 7:30–9 AM in Room 210A. Breakfast is at 8 AM in Room 212A." }
 ];
 
 /* Shared venue info (used by both events). */
@@ -208,7 +211,7 @@ window.SUMMIT.EVENTS = [
             title: "Check-In + Registration",
             location: "Room 210A",
             description: "Check in any time from 7:30 to 9 AM." },
-          { start: "09:00", end: "09:15", type: "meal", title: "Breakfast",
+          { start: "08:00", type: "meal", title: "Breakfast",
             location: "Room 212A" },
           { start: "09:30", end: "10:30", type: "education", title: "AVCA Education Sessions",
             description: "Your LOVB host picks the session and takes your group.",
