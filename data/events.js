@@ -61,7 +61,7 @@ window.SUMMIT.ANNOUNCEMENTS = [
     text: "Make sure you have your AVCA badge." },
   { events: ["junior"], until: "2026-12-18T09:00",
     title: "Check-in update:",
-    text: "Junior Summit check-in is Friday morning, 7:30–9 AM in Room 210A. Breakfast is at 8 AM in the pre-function space outside the ballroom on the 3rd floor." }
+    text: "Junior Summit check-in is Friday morning, 7:30–9 AM in Room 210A. Breakfast is at 8 AM in Room 212A." }
 ];
 
 /* Shared venue info (used by both events). */
@@ -212,8 +212,7 @@ window.SUMMIT.EVENTS = [
             location: "Room 210A",
             description: "Check in any time from 7:30 to 9 AM." },
           { start: "08:00", type: "meal", title: "Breakfast",
-            location: "3rd Floor · Ballroom Pre-Function",
-            description: "In the pre-function space outside the ballroom on the 3rd floor." },
+            location: "Room 212A" },
           { start: "09:30", end: "10:30", type: "education", title: "AVCA Education Sessions",
             description: "Your LOVB host picks the session and takes your group.",
             tracks: [
