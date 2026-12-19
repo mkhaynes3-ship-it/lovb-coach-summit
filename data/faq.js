@@ -42,7 +42,7 @@ window.SUMMIT.FAQ = [
         q: "When does the Summit end?",
         answer: {
           coach: "Thursday, December 17. The last session, Session 9, ends at 1:30 PM. There is no afternoon Closing Session; the pro merch giveaway follows the 9 AM Large Group Session. NCAA Semifinals are that evening at the Alamodome.",
-          junior: "Sunday, December 20. The LOVB Closing Session is 9–9:50 AM in Room 211. After lunch, we meet in the Riverside lobby at noon and walk to the game. Doors open at 1 PM and the NCAA Championship Match starts at 2:30 PM."
+          junior: "Sunday, December 20. The LOVB Closing Session is 9–9:50 AM in Room 211. After lunch, we meet in the Marriott Rivercenter lobby at noon and walk to the game. Doors open at 1 PM and the NCAA Championship Match starts at 2:30 PM."
         }
       }
     ]
