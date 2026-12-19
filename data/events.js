@@ -53,15 +53,9 @@ window.SUMMIT.DEFAULT_EVENT = "junior";
 /* Announcement banners (top of every page).
    events: which Summit sees it. until: hides after this Central Time (YYYY-MM-DDTHH:MM). */
 window.SUMMIT.ANNOUNCEMENTS = [
-  { events: ["coach"], until: "2026-12-17T13:30",
-    title: "AVCA Beach Court + AVCA Court 2:",
-    text: "Go around to the main entrance on the first floor to get to Hall 3. We're in Hall 3 today. See you soon on the court!" },
-  { events: ["coach"], until: "2026-12-17T23:59",
-    title: "Reminder:",
-    text: "Make sure you have your AVCA badge." },
-  { events: ["junior"], until: "2026-12-18T09:00",
-    title: "Check-in update:",
-    text: "Junior Summit check-in is Friday morning, 7:30–9 AM in Room 210A. Breakfast is at 8 AM in Room 212A." }
+  { events: ["junior"], until: "2026-12-20T14:30",
+    title: "Schedule changed:",
+    text: "Sunday's schedule has changed. Make sure to check it!" }
 ];
 
 /* Shared venue info (used by both events). */
