@@ -305,16 +305,22 @@ window.SUMMIT.EVENTS = [
       {
         date: "2026-12-20", // Sunday
         items: [
-          { start: "08:00", timeLabel: "Morning", type: "logistics", icon: "plane",
-            title: "Hotel check-out",
-            description: "Check out and store your bags at the hotel." },
-          { start: "09:00", end: "09:45", type: "meal", title: "Breakfast" },
-          { start: "10:00", end: "11:00", type: "education", title: "AVCA Education Session",
-            tracks: [
-              { title: "Less Talk, Better Play: A Feedback for Pressure Moments", location: "Room 217AB" }
-            ] },
-          { start: "11:15", end: "12:15", type: "special", title: "LOVB Closing Session",
-            location: "Room 216AB" },
+          { start: "08:00", end: "09:00", type: "meal", title: "Breakfast",
+            location: "Room 211" },
+          { start: "09:00", end: "09:50", type: "special", title: "LOVB Closing Session",
+            location: "Room 211" },
+          { start: "10:00", end: "11:30", type: "logistics", icon: "plane",
+            title: "Free Time + Hotel Check-Out",
+            description: "Check out of the hotel and store your bags." },
+          { start: "11:30", type: "meal", title: "Grab-and-Go Lunch",
+            location: "Room 211" },
+          { start: "12:00", type: "logistics", icon: "people",
+            title: "Meet + Walk to the Game / FanFest",
+            location: "Riverside Lobby",
+            description: "Meet in the Riverside lobby, then we walk to the game and FanFest together." },
+          { start: "13:00", type: "logistics", icon: "arrow",
+            title: "Doors Open",
+            location: "Alamodome" },
           { start: "14:30", type: "match",
             title: "NCAA Championship Match",
             location: "Alamodome" }
